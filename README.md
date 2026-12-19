@@ -108,6 +108,8 @@ Ollama. All binaries read `data/brain.db` / `data/notes` from env vars
 2. **Configure**: copy `.env.tpl` to `.env` and fill in `NOTION_SECRET_KEY`,
    `NOTION_ROOT_PAGE`, `DROPBOX_DIR` (locally synced Dropbox folder) and
    `LLM_API_KEY`. Set `OLLAMA_URL` if Ollama is not on localhost.
+   Get that `NOTION_SECRET_KEY` in:
+    Notion > Settings > Developer > Personal access token > New token
 
 3. **Install Ollama** and pull the embedding model:
 
