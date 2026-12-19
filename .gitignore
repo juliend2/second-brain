@@ -1,1 +1,14 @@
+# Config:
+.env
+
+# Dev:
+*.swp
+
+# Data:
 /data/notes/
+
+# Executables:
+/brain-ingest
+/brain-enrich
+/brain-mcp
+/brain-server
